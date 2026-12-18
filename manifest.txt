@@ -1,0 +1,6 @@
+DF-01 | Cedar Studio | Fictional training only
+Authorised by fictional custodian R. Vale. Examine only these files to reconcile inventory 17.
+FAT12 clock set to UTC by scenario. Handover 2025-06-12 10:00 UTC.
+SHA-256  69e05d0ff8204f59b17eb102522d1c8866cb5663ee748e889e3f70b7c9fc25f4  DF01.dd (1474560 bytes)
+comparison.dd is intentionally altered. Use only in the browser comparison.
+Work on a duplicate. Do not mount or write to a device.
